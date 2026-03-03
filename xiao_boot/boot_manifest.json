@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "boots": [
+    {
+      "device": "chopin",
+      "partition": "boot",
+      "model": "M2104K10AC",
+      "sha256": "EC7EF1343B410D04C35FB3567374418173D0DFF104352711C2D24B41D467AD1A",
+      "fingerprint": "Redmi/chopin/chopin:13/TP1A.220624.014/V14.0.8.0.TKPCNXM:user/release-keys",
+      "id": "chopin_V14.0.8.0.TKPCNXM_boot",
+      "incremental": "V14.0.8.0.TKPCNXM",
+      "file": "https://raw.githubusercontent.com/stevenwang288/better-codex-local/main/xiao_boot/boots/chopin/V14.0.8.0.TKPCNXM/boot.img.zip"
+    }
+  ]
+}
